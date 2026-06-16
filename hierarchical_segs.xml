@@ -1,0 +1,1969 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProgramUnit PointerSize="32" Arch="x86">
+	<Section Name=".text" StartAddress="0x10001000" Size="0xAAB000"/>
+	<Section Name=".rdata" StartAddress="0x10AAB000" Size="0x163000"/>
+	<Section Name=".data" StartAddress="0x10C0E000" Size="0x605B8"/>
+	<Section Name=".bss" StartAddress="0x10C6E5B8" Size="0x6BA48"/>
+	<Section Name=".tls" StartAddress="0x10CDA000" Size="0x1000"/>
+	<Section Name=".rsrc" StartAddress="0x10CDB000" Size="0xB000"/>
+	<Section Name=".reloc" StartAddress="0x10CE6000" Size="0x7B000"/>
+	
+	<SegmentGroup Name="MSDLL" IsBuildChainArtifact="True">
+		<SegmentAddress Section=".rdata" StartAddress="0x10AAB000"/>
+		<SegmentAddress Section=".tls" StartAddress="0x10CDA000"/>
+		<SegmentAddress Section=".rsrc" StartAddress="0x10CDB000"/>
+		<SegmentAddress Section=".reloc" StartAddress="0x10CE6000"/>
+		<Segment Name="MSDLL" SymPrefix="MSDLL">
+			<SegmentAddress Section=".rdata" StartAddress="0x10AAB000"/>
+			<SegmentAddress Section=".tls" StartAddress="0x10CDA000"/>
+			<SegmentAddress Section=".rsrc" StartAddress="0x10CDB000"/>
+			<SegmentAddress Section=".reloc" StartAddress="0x10CE6000"/>
+		</Segment>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="cpp" IsBuildChainArtifact="True">
+		<SegmentAddress Section=".rdata" StartAddress="0x10AABA34"/>
+		<Segment Name="ExceptionVector" SymPrefix="ExcpVec">
+			<SegmentAddress Section=".rdata" StartAddress="0x10AABA34"/>
+		</Segment>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="Preface">
+		<SegmentAddress Section=".text" StartAddress="0x10001000"/>
+		<SegmentAddress Section=".rdata" StartAddress="0x10AADE9C"/>
+		<SegmentAddress Section=".data" StartAddress="0x10C0E000"/>
+		
+		<Segment Name="_SegOmicron" SymPrefix="SegOmicron">
+			<SegmentAddress Section=".rdata" StartAddress="0x10AADE9C"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C0E000"/>
+		</Segment>
+		<Segment Name="_SegMu" SymPrefix="SegMu">
+			<SegmentAddress Section=".text" StartAddress="0x10001000"/>
+		</Segment>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="GameSystems">
+		<SegmentAddress Section=".text" StartAddress="0x10001080"/>
+		<SegmentAddress Section=".rdata" StartAddress="0x10AAE000"/>
+		<SegmentAddress Section=".data" StartAddress="0x10C0E024"/>
+		<SegmentAddress Section=".bss" StartAddress="0x10C6E5B8"/>
+		
+		<SegmentGroup Name="Scene" SymPrefix="SCE">
+			<SegmentAddress Section=".text" StartAddress="0x10001080"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10AAE000"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C0E024"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C6E5B8"/>
+			
+			<Segment Name="_Balcony" SymPrefix="Balcony">
+				<SegmentAddress Section=".text" StartAddress="0x10001080"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AAE000"/>
+			</Segment>
+			
+			<Segment Name="_BaseRoof" SymPrefix="BaseRoof">
+				<SegmentAddress Section=".text" StartAddress="0x100021F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AAE0F4"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E024"/>
+			</Segment>
+			
+			<Segment Name="_BuildUI" SymPrefix="BuildUI">
+				<SegmentAddress Section=".text" StartAddress="0x10005800"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AAE350"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E080"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6E5B8"/>
+			</Segment>
+			
+			<Segment Name="_Ceiling" SymPrefix="Ceiling">
+				<SegmentAddress Section=".text" StartAddress="0x10006550"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AAE9E4"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E090"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6E608"/>
+			</Segment>
+			
+			<Segment Name="_Cloud" SymPrefix="Cloud">
+				<SegmentAddress Section=".text" StartAddress="0x1000DD90"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AAF2A8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E0E4"/>
+			</Segment>
+			
+			<Segment Name="_Column" SymPrefix="Column">
+				<SegmentAddress Section=".text" StartAddress="0x1000F110"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AAF5BC"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E108"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6E640"/>
+			</Segment>
+			
+			<Segment Name="_CurvedPool" SymPrefix="CurvedPool">
+				<SegmentAddress Section=".text" StartAddress="0x10010D70"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AAF71C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E178"/>
+			</Segment>
+			
+			<Segment Name="_CurvedWall" SymPrefix="CurvedWall">
+				<SegmentAddress Section=".text" StartAddress="0x1001AD50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AAFB74"/>
+			</Segment>
+			
+			<Segment Name="_DesignMode" SymPrefix="DesignMode">
+				<SegmentAddress Section=".text" StartAddress="0x1001E190"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AAFEE4"/>
+			</Segment>
+			
+			<Segment Name="_SegAlphaH2" SymPrefix="_SegAlphaH2">
+				<SegmentAddress Section=".text" StartAddress="0x10024AF0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AB0273"/>
+			</Segment>
+			
+			<Segment Name="_Fence" SymPrefix="Fence">
+				<SegmentAddress Section=".text" StartAddress="0x10025710"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AB0323"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E1E0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6E718"/>
+			</Segment>
+			
+			<Segment Name="_Fireplace" SymPrefix="Fireplace">
+				<SegmentAddress Section=".text" StartAddress="0x10036000"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AB0E60"/>
+			</Segment>
+			
+			<Segment Name="_Floor" SymPrefix="Floor">
+				<SegmentAddress Section=".text" StartAddress="0x10037A50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AB0F04"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E290"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6E750"/>
+			</Segment>
+			
+			<Segment Name="_Layer" SymPrefix="Layer">
+				<SegmentAddress Section=".text" StartAddress="0x10067550"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AB3494"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E490"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6E8F8"/>
+			</Segment>
+			
+			<Segment Name="_LoadSave" SymPrefix="LoadSave">
+				<SegmentAddress Section=".text" StartAddress="0x1006EE60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AB3EB4"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E580"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6E960"/>
+			</Segment>
+			
+			<Segment Name="_Lot" SymPrefix="Lot">
+				<SegmentAddress Section=".text" StartAddress="0x10074D30"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AB4728"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0E6C4"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6E978"/>
+			</Segment>
+			
+			<Segment Name="_Model" SymPrefix="Model">
+				<SegmentAddress Section=".text" StartAddress="0x100DBA30"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABAA6C"/>
+			</Segment>
+			
+			<Segment Name="_ModularStairs" SymPrefix="ModStairs">
+				<SegmentAddress Section=".text" StartAddress="0x100DBF30"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABAAD8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0EE78"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6EF68"/>
+			</Segment>
+			
+			<Segment Name="_Object" SymPrefix="Object">
+				<SegmentAddress Section=".text" StartAddress="0x100F8460"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABB664"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0EF20"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6EFC0"/>
+			</Segment>
+			
+			<Segment Name="_Partition" SymPrefix="Partition">
+				<SegmentAddress Section=".text" StartAddress="0x10110170"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABCB54"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F004"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6F698"/>
+			</Segment>
+			
+			<Segment Name="_Platform" SymPrefix="Platform">
+				<SegmentAddress Section=".text" StartAddress="0x1011DA50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABD6F8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F058"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6F6A8"/>
+			</Segment>
+			
+			<Segment Name="_Polygon" SymPrefix="Polygon">
+				<SegmentAddress Section=".text" StartAddress="0x10120D20"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABD944"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F118"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6F6C0"/>
+			</Segment>
+			
+			<Segment Name="_Pond" SymPrefix="Pond">
+				<SegmentAddress Section=".text" StartAddress="0x10125B00"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABDC44"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F12C"/>
+			</Segment>
+			
+			<Segment Name="_Pool" SymPrefix="Pool">
+				<SegmentAddress Section=".text" StartAddress="0x1012FD70"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABE648"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F228"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6F700"/>
+			</Segment>
+			
+			<Segment Name="_Puddle" SymPrefix="Puddle">
+				<SegmentAddress Section=".text" StartAddress="0x10137D60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABED28"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6F798"/>
+			</Segment>
+			
+			<Segment Name="_RecMerge" SymPrefix="RecMerge">
+				<SegmentAddress Section=".text" StartAddress="0x10138C80"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABEF14"/>
+			</Segment>
+			
+			<Segment Name="_ResKeyMap" SymPrefix="ResKeyMap">
+				<SegmentAddress Section=".text" StartAddress="0x1013A170"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABEF48"/>
+			</Segment>
+			
+			<Segment Name="_Road" SymPrefix="Road">
+				<SegmentAddress Section=".text" StartAddress="0x1013A4F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABEF90"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F38C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6F7C8"/>
+			</Segment>
+			
+			<Segment Name="_Roof" SymPrefix="Roof">
+				<SegmentAddress Section=".text" StartAddress="0x10156880"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ABFC48"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F440"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6F844"/>
+			</Segment>
+			
+			<Segment Name="_Room" SymPrefix="Room">
+				<SegmentAddress Section=".text" StartAddress="0x101D2E20"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC3BA4"/>
+			</Segment>
+			
+			<Segment Name="_Rug" SymPrefix="Rug">
+				<SegmentAddress Section=".text" StartAddress="0x101D77C0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC3DD3"/>
+			</Segment>
+			
+			<Segment Name="_Sea" SymPrefix="Sea">
+				<SegmentAddress Section=".text" StartAddress="0x101D8D20"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC3E18"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F690"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6FB18"/>
+			</Segment>
+			
+			<Segment Name="_Sky" SymPrefix="Sky">
+				<SegmentAddress Section=".text" StartAddress="0x101DEBB0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC4544"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F754"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6FBB0"/>
+			</Segment>
+			
+			<Segment Name="_Stair" SymPrefix="Stair">
+				<SegmentAddress Section=".text" StartAddress="0x101E7090"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC62E0"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F918"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6FD60"/>
+			</Segment>
+			
+			<Segment Name="_StiltedFoundation" SymPrefix="StiltedFdn">
+				<SegmentAddress Section=".text" StartAddress="0x101E8B60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC63F4"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6FE08"/>
+			</Segment>
+			
+			<Segment Name="_Terrain" SymPrefix="Terrain">
+				<SegmentAddress Section=".text" StartAddress="0x101EFC30"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC67C4"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0F9B8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6FE38"/>
+			</Segment>
+			
+			<Segment Name="_Tile" SymPrefix="Tile">
+				<SegmentAddress Section=".text" StartAddress="0x102064F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC7610"/>
+			</Segment>
+			
+			<Segment Name="_Wall" SymPrefix="Wall">
+				<SegmentAddress Section=".text" StartAddress="0x10206950"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC76D0"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0FA68"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C6FEB0"/>
+			</Segment>
+			
+			<Segment Name="_Window" SymPrefix="Window">
+				<SegmentAddress Section=".text" StartAddress="0x102315B0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC8CA8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0FB20"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70080"/>
+			</Segment>
+			
+			<Segment Name="_World" SymPrefix="World">
+				<SegmentAddress Section=".text" StartAddress="0x102333C0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AC8D44"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0FB5C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C700C0"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="Catalog" SymPrefix="CT">
+			<SegmentAddress Section=".text" StartAddress="0x10261CE0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10ACB818"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C0FF3C"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C70530"/>
+			
+			<Segment Name="_Catalog" SymPrefix="Catalog">
+				<SegmentAddress Section=".text" StartAddress="0x10261CE0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACB818"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C0FF3C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70530"/>
+			</Segment>
+			
+			<Segment Name="_Product" SymPrefix="Product">
+				<SegmentAddress Section=".text" StartAddress="0x10269B90"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACC530"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70750"/>
+			</Segment>
+			
+			<Segment Name="_Store" SymPrefix="Store">
+				<SegmentAddress Section=".text" StartAddress="0x102723B0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACCDF4"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="UserTool" SymPrefix="UT">
+			<SegmentAddress Section=".text" StartAddress="0x102733E0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10ACD06C"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C12014"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C70770"/>
+			
+			<Segment Name="_BasementPlace" SymPrefix="BasementPlace">
+				<SegmentAddress Section=".text" StartAddress="0x102733E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACD06C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C12014"/>
+			</Segment>
+			
+			<Segment Name="_BlueprintPlace" SymPrefix="BlueprintPlace">
+				<SegmentAddress Section=".text" StartAddress="0x10276770"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACD210"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C12030"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70770"/>
+			</Segment>
+			
+			<Segment Name="_DeckPlace" SymPrefix="DeckPlace">
+				<SegmentAddress Section=".text" StartAddress="0x1027DF70"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACDDAF"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C12124"/>
+			</Segment>
+			
+			<Segment Name="_FloorPatternPlace" SymPrefix="FloorPtnPlace">
+				<SegmentAddress Section=".text" StartAddress="0x102891C0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACE51F"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C12168"/>
+			</Segment>
+			
+			<Segment Name="_ModStairsPlace" SymPrefix="ModStairsPlace">
+				<SegmentAddress Section=".text" StartAddress="0x1028B430"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACE630"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C121C0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C709A8"/>
+			</Segment>
+			
+			<Segment Name="_RoofPlace" SymPrefix="RoofPlace">
+				<SegmentAddress Section=".text" StartAddress="0x10293A60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACE7FC"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C121C8"/>
+			</Segment>
+			
+			<Segment Name="_UserObjPlace" SymPrefix="UserObjPlace">
+				<SegmentAddress Section=".text" StartAddress="0x102A0230"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACECDC"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C12210"/>
+			</Segment>
+			
+			<Segment Name="_BasementTool" SymPrefix="BasementTool">
+				<SegmentAddress Section=".text" StartAddress="0x102A5E10"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACEFE8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70A08"/>
+			</Segment>
+			
+			<Segment Name="_BuyBuildTool" SymPrefix="BuyBuildTool">
+				<SegmentAddress Section=".text" StartAddress="0x102AAA60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACF468"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C1230C"/>
+			</Segment>
+			
+			<Segment Name="_CurvedPoolTool" SymPrefix="CurvedPoolTool">
+				<SegmentAddress Section=".text" StartAddress="0x102AC800"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACF648"/>
+			</Segment>
+			
+			<Segment Name="_Debug" SymPrefix="Debug">
+				<SegmentAddress Section=".text" StartAddress="0x102AEC10"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ACF8F0"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C12320"/>
+			</Segment>
+			
+			<Segment Name="_EffectTool" SymPrefix="EffectTool">
+				<SegmentAddress Section=".text" StartAddress="0x102AFB36"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD0218"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70A88"/>
+			</Segment>
+			
+			<Segment Name="_EyeDropperTool" SymPrefix="EyeDropperTool">
+				<SegmentAddress Section=".text" StartAddress="0x102B3B60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD0558"/>
+			</Segment>
+			
+			<Segment Name="_FireplaceTool" SymPrefix="FireplaceTool">
+				<SegmentAddress Section=".text" StartAddress="0x102B5C00"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD081C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C123C4"/>
+			</Segment>
+			
+			<Segment Name="_SegGammaL" SymPrefix="GammaL">
+				<SegmentAddress Section=".text" StartAddress="0x102BAF90"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD0D20"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C123EC"/>
+			</Segment>
+			
+			<Segment Name="_SegGammaM" SymPrefix="GammaM">
+				<SegmentAddress Section=".text" StartAddress="0x102BB3C0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD0E33"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C1459C"/>
+			</Segment>
+			
+			<Segment Name="_UserToolUtils" SymPrefix="UserToolUtils">
+				<SegmentAddress Section=".text" StartAddress="0x102BD350"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD1017"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C145E0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70AA8"/>
+			</Segment>
+			
+			<Segment Name="_SegDeltaB" SymPrefix="DeltaB">
+				<SegmentAddress Section=".text" StartAddress="0x102D2146"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD3A50"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C18BCC"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70CD8"/>
+			</Segment>
+			
+			<Segment Name="_Roof" SymPrefix="Roof">
+				<SegmentAddress Section=".text" StartAddress="0x102E13E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD40D0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70E48"/>
+			</Segment>
+			
+			<Segment Name="_Sledgehammer" SymPrefix="Sledgehammer">
+				<SegmentAddress Section=".text" StartAddress="0x102E6B90"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD4868"/>
+			</Segment>
+			
+			<Segment Name="_TerrainSculpt" SymPrefix="TerrainSculpt">
+				<SegmentAddress Section=".text" StartAddress="0x102F07A0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD5480"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C18C70"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70E90"/>
+			</Segment>
+			
+			<Segment Name="_Undoable" SymPrefix="Undoable">
+				<SegmentAddress Section=".text" StartAddress="0x102F2340"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD5884"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C1AF48"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C70FB0"/>
+			</Segment>
+			
+			<Segment Name="_Water" SymPrefix="Water">
+				<SegmentAddress Section=".text" StartAddress="0x10317970"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD84E8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C1D200"/>
+			</Segment>
+			
+			<Segment Name="_World" SymPrefix="World">
+				<SegmentAddress Section=".text" StartAddress="0x10318A60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AD87A4"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C1D29C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C71150"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="ResourceSystem" SymPrefix="ResSys">
+			<SegmentAddress Section=".text" StartAddress="0x1034B690"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10ADC1C0"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C1DAF8"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C71D08"/>
+			
+			<Segment Name="_Animation" SymPrefix="Animation">
+				<SegmentAddress Section=".text" StartAddress="0x1034B690"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10ADC1C0"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C1DAF8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C71D08"/>
+			</Segment>
+			
+			<Segment Name="_Install" SymPrefix="Install">
+				<SegmentAddress Section=".text" StartAddress="0x10386480"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AE6B70"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C1E300"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C724D0"/>
+			</Segment>
+			
+			<Segment Name="_JobManager" SymPrefix="JobManager">
+				<SegmentAddress Section=".text" StartAddress="0x103914FC"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AF5234"/>
+			</Segment>
+			
+			<Segment Name="_Locale" SymPrefix="Locale">
+				<SegmentAddress Section=".text" StartAddress="0x10395010"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AF5474"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C22370"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72BF0"/>
+			</Segment>
+			
+			<Segment Name="_Save" SymPrefix="Save">
+				<SegmentAddress Section=".text" StartAddress="0x103971B0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AF9B0C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C224B0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72C28"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="CAS" SymPrefix="CAS">
+			<SegmentAddress Section=".text" StartAddress="0x1039CED0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10AFA410"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C24814"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C72D20"/>
+			
+			<Segment Name="_BlendGeo" SymPrefix="BlendGeo">
+				<SegmentAddress Section=".text" StartAddress="0x1039CED0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFA410"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72D20"/>
+			</Segment>
+			
+			<Segment Name="_BlendUnit" SymPrefix="BlendUnit">
+				<SegmentAddress Section=".text" StartAddress="0x1039D630"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFA4D8"/>
+			</Segment>
+			
+			<Segment Name="_Cache" SymPrefix="Cache">
+				<SegmentAddress Section=".text" StartAddress="0x1039DF90"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFA5AC"/>
+			</Segment>
+			
+			<Segment Name="CASUtils" SymPrefix="CASUtils">
+				<SegmentAddress Section=".text" StartAddress="0x1039EC50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFA5D8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C24814"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72D28"/>
+			</Segment>
+			
+			<Segment Name="_ColorInfo" SymPrefix="ColorInfo">
+				<SegmentAddress Section=".text" StartAddress="0x103B0580"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFDD40"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72D58"/>
+			</Segment>
+			
+			<Segment Name="_Complate" SymPrefix="Complate">
+				<SegmentAddress Section=".text" StartAddress="0x103B1F00"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFE09C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C24F10"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72D6C"/>
+			</Segment>
+			
+			<Segment Name="_CompositorCache" SymPrefix="CompositorCache">
+				<SegmentAddress Section=".text" StartAddress="0x103B6A50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFE46C"/>
+			</Segment>
+			
+			<Segment Name="_Dependency" SymPrefix="Dependency">
+				<SegmentAddress Section=".text" StartAddress="0x103B8270"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFE5E0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72D88"/>
+			</Segment>
+			
+			<Segment Name="_CompoundBlend" SymPrefix="CompoundBlend">
+				<SegmentAddress Section=".text" StartAddress="0x103B9780"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFE780"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72DB0"/>
+			</Segment>
+			
+			<Segment Name="_DesignModePreset" SymPrefix="DesignModePreset">
+				<SegmentAddress Section=".text" StartAddress="0x103B9CD0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFE898"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C25080"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72DC4"/>
+			</Segment>
+			
+			<Segment Name="_FacialBlend" SymPrefix="FacialBlend">
+				<SegmentAddress Section=".text" StartAddress="0x103BF940"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFED6C"/>
+			</Segment>
+			
+			<Segment Name="_Geometry" SymPrefix="Geometry">
+				<SegmentAddress Section=".text" StartAddress="0x103C2250"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFF170"/>
+			</Segment>
+			
+			<Segment Name="_ModelBuilder" SymPrefix="ModelBuilder">
+				<SegmentAddress Section=".text" StartAddress="0x103C35F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10AFF318"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C250C8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72ED0"/>
+			</Segment>
+			
+			<Segment Name="_ResLookup" SymPrefix="ResLookup">
+				<SegmentAddress Section=".text" StartAddress="0x103D9F50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B00150"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72F44"/>
+			</Segment>
+			
+			<Segment Name="_SimBuilder" SymPrefix="SimBuilder">
+				<SegmentAddress Section=".text" StartAddress="0x103DB030"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0034C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C25154"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72F48"/>
+			</Segment>
+			
+			<Segment Name="_SkinController" SymPrefix="SkinController">
+				<SegmentAddress Section=".text" StartAddress="0x103EBEF0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B00FD0"/>
+			</Segment>
+			
+			<Segment Name="_SkinTonePreset" SymPrefix="SkinTonePreset">
+				<SegmentAddress Section=".text" StartAddress="0x103EC7D0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B01100"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C72FE0"/>
+			</Segment>
+			
+			<Segment Name="_SpeciesDefRes" SymPrefix="SpeciesDefRes">
+				<SegmentAddress Section=".text" StartAddress="0x103EDFA0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B012F0"/>
+			</Segment>
+			
+			<Segment Name="_TextureBuilder" SymPrefix="TextureBuilder">
+				<SegmentAddress Section=".text" StartAddress="0x103EF4E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B01480"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27380"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73068"/>
+			</Segment>
+			
+			<Segment Name="_TextureCompositor" SymPrefix="TextureCompositor">
+				<SegmentAddress Section=".text" StartAddress="0x103F8ED0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B023E8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27444"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73410"/>
+			</Segment>
+			
+			<Segment Name="_UserPresetList" SymPrefix="UserPresetList">
+				<SegmentAddress Section=".text" StartAddress="0x10404B20"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B02A80"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="Services" SymPrefix="SVC">
+			<SegmentAddress Section=".text" StartAddress="0x10406020"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B02B8C"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C735B0"/>
+			
+			<Segment Name="_Device" SymPrefix="Device">
+				<SegmentAddress Section=".text" StartAddress="0x10406020"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B02B8C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C735B0"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="Routing" SymPrefix="Rtg">
+			<SegmentAddress Section=".text" StartAddress="0x10413F30"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B05770"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C27678"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C73870"/>
+			
+			<Segment Name="_PathNode" SymPrefix="PathNode">
+				<SegmentAddress Section=".text" StartAddress="0x103F8ED0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B023E8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27444"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73410"/>
+			</Segment>
+			
+			<Segment Name="_PathPlanner" SymPrefix="PathPlanner">
+				<SegmentAddress Section=".text" StartAddress="0x10418030"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B068FC"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2788C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73924"/>
+			</Segment>
+			
+			<Segment Name="_QuadTree" SymPrefix="QuadTree">
+				<SegmentAddress Section=".text" StartAddress="0x1045F030"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B095E0"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27B58"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73AA0"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="Physics" SymPrefix="Phys">
+			<SegmentAddress Section=".text" StartAddress="0x1046ED20"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B0B538"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C27E38"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C73DB0"/>
+			
+			<Segment Name="_KDTree" SymPrefix="KDTree">
+				<SegmentAddress Section=".text" StartAddress="0x1046ED20"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0B538"/>
+			</Segment>
+			
+			<Segment Name="_LooseQuadTree" SymPrefix="LooseQuadTree">
+				<SegmentAddress Section=".text" StartAddress="0x10478420"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0B6D8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27E38"/>
+			</Segment>
+			
+			<Segment Name="_Shapes" SymPrefix="Shapes">
+				<SegmentAddress Section=".text" StartAddress="0x10479A80"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0B7EC"/>
+			</Segment>
+			
+			<Segment Name="_System" SymPrefix="System">
+				<SegmentAddress Section=".text" StartAddress="0x1047DD40"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0B8F0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73DB0"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="Renderer" SymPrefix="Render">
+			<SegmentAddress Section=".text" StartAddress="0x1047E670"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B0BA38"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C27E90"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C73DBC"/>
+			
+			<Segment Name="_SegEpsilonAA" SymPrefix="EpsilonAA">
+				<SegmentAddress Section=".text" StartAddress="0x1047E670"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0BA38"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27E90"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73DBC"/>
+			</Segment>
+			
+			<Segment Name="_AOSolver" SymPrefix="AOSolver">
+				<SegmentAddress Section=".text" StartAddress="0x1047FC60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0BF4C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27EB0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73E40"/>
+			</Segment>
+			
+			<Segment Name="_DisplayList" SymPrefix="DisplayList">
+				<SegmentAddress Section=".text" StartAddress="0x10485660"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0C364"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27EF0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73E78"/>
+			</Segment>
+			
+			<Segment Name="_EAText" SymPrefix="EAText">
+				<SegmentAddress Section=".text" StartAddress="0x10488320"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0DC98"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27F40"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73F34"/>
+			</Segment>
+			
+			<Segment Name="_SegEpsilonAD" SymPrefix="EpsilonAD">
+				<SegmentAddress Section=".text" StartAddress="0x104894C0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0DEEC"/>
+			</Segment>
+			
+			<Segment Name="_FrameDB" SymPrefix="FrameDB">
+				<SegmentAddress Section=".text" StartAddress="0x10489D80"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0E08C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27F68"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73F48"/>
+			</Segment>
+			
+			<Segment Name="_SegEpsilonAF" SymPrefix="EpsilonAF">
+				<SegmentAddress Section=".text" StartAddress="0x1048AA30"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0E1C0"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27F80"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73F68"/>
+			</Segment>
+			
+			<Segment Name="_SegEpsilonAG" SymPrefix="EpsilonAG">
+				<SegmentAddress Section=".text" StartAddress="0x1048ADE0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0E248"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27F88"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73F90"/>
+			</Segment>
+			
+			<Segment Name="_Genie" SymPrefix="Genie">
+				<SegmentAddress Section=".text" StartAddress="0x1048B440"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0E288"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C27FE0"/>
+			</Segment>
+			
+			<Segment Name="_Ghost" SymPrefix="Ghost">
+				<SegmentAddress Section=".text" StartAddress="0x1048B690"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0E2E8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C73FD0"/>
+			</Segment>
+			
+			<Segment Name="_Instancing" SymPrefix="Instancing">
+				<SegmentAddress Section=".text" StartAddress="0x1048D8B0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0E72C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C28038"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C74A34"/>
+			</Segment>
+			
+			<Segment Name="_SegEpsilonAI" SymPrefix="EpsilonAI">
+				<SegmentAddress Section=".text" StartAddress="0x10490BC0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0E974"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2804C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C74AA0"/>
+			</Segment>
+			
+			<Segment Name="_Lighting" SymPrefix="Lighting">
+				<SegmentAddress Section=".text" StartAddress="0x10491160"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B0EA3C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C28090"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C74AB0"/>
+			</Segment>
+			
+			<Segment Name="_LightUpdateTree" SymPrefix="LightUpdateTree">
+				<SegmentAddress Section=".text" StartAddress="0x104BB840"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B10F60"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C28430"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C75B50"/>
+			</Segment>
+			
+			<Segment Name="_LineSet" SymPrefix="LineSet">
+				<SegmentAddress Section=".text" StartAddress="0x104BEA20"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B112B8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C75BB0"/>
+			</Segment>
+			
+			<Segment Name="_Material" SymPrefix="Material">
+				<SegmentAddress Section=".text" StartAddress="0x104C06E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B11384"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C284A0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C75CB8"/>
+			</Segment>
+			
+			<Segment Name="_MeshPool" SymPrefix="MeshPool">
+				<SegmentAddress Section=".text" StartAddress="0x104C5BE0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B11820"/>
+			</Segment>
+			
+			<Segment Name="_Meteor" SymPrefix="Meteor">
+				<SegmentAddress Section=".text" StartAddress="0x104C6DF0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B11928"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C75CF4"/>
+			</Segment>
+			
+			<Segment Name="_Model" SymPrefix="Model">
+				<SegmentAddress Section=".text" StartAddress="0x104C7270"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B119A8"/>
+			</Segment>
+			
+			<Segment Name="_RenderPick" SymPrefix="RenderPick">
+				<SegmentAddress Section=".text" StartAddress="0x104D4070"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B12874"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C284E8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C75D08"/>
+			</Segment>
+			
+			<Segment Name="_RenderSystem" SymPrefix="RenderSystem">
+				<SegmentAddress Section=".text" StartAddress="0x104D6E40"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B12F48"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C285FC"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C75F70"/>
+			</Segment>
+			
+			<Segment Name="_Scene" SymPrefix="Scene">
+				<SegmentAddress Section=".text" StartAddress="0x104DA340"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B13690"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2A780"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C75FD0"/>
+			</Segment>
+			
+			<Segment Name="_ScreenCapEff" SymPrefix="ScreenCapEff">
+				<SegmentAddress Section=".text" StartAddress="0x104FA8F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B15904"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2A980"/>
+			</Segment>
+			
+			<Segment Name="_Sculpture" SymPrefix="Sculpture">
+				<SegmentAddress Section=".text" StartAddress="0x104FC7E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B15AFC"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C76910"/>
+			</Segment>
+			
+			<Segment Name="_Shadow" SymPrefix="Shadow">
+				<SegmentAddress Section=".text" StartAddress="0x104FDFA0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B15D64"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C76940"/>
+			</Segment>
+			
+			<Segment Name="_Skin" SymPrefix="Skin">
+				<SegmentAddress Section=".text" StartAddress="0x104FF200"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B15F48"/>
+			</Segment>
+			
+			<Segment Name="_SpeedTree" SymPrefix="SpeedTree">
+				<SegmentAddress Section=".text" StartAddress="0x104FF7D0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B15FAC"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2A9FC"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C76948"/>
+			</Segment>
+			
+			<Segment Name="_StiltFndn" SymPrefix="StiltFndn">
+				<SegmentAddress Section=".text" StartAddress="0x1050AB50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B16AC8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C77370"/>
+			</Segment>
+			
+			<Segment Name="_Swarm" SymPrefix="Swarm">
+				<SegmentAddress Section=".text" StartAddress="0x1050CB70"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B16C78"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2ABA4"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C776C8"/>
+			</Segment>
+			
+			<Segment Name="_Texture" SymPrefix="Texture">
+				<SegmentAddress Section=".text" StartAddress="0x10514730"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B175B8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2AE50"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C77814"/>
+			</Segment>
+			
+			<Segment Name="_Thumbnail" SymPrefix="Thumbnail">
+				<SegmentAddress Section=".text" StartAddress="0x10515900"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B17864"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2AE98"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C77850"/>
+			</Segment>
+			
+			<Segment Name="_Text" SymPrefix="Text">
+				<SegmentAddress Section=".text" StartAddress="0x105167C0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B17B10"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C77864"/>
+			</Segment>
+			
+			<Segment Name="_ThermalSim" SymPrefix="ThermalSim">
+				<SegmentAddress Section=".text" StartAddress="0x10516FD0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B17B90"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2AF18"/>
+			</Segment>
+			
+			<Segment Name="_Water" SymPrefix="Water">
+				<SegmentAddress Section=".text" StartAddress="0x105181E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B17C8C"/>
+			</Segment>
+			
+			<Segment Name="_Werewolf" SymPrefix="Werewolf">
+				<SegmentAddress Section=".text" StartAddress="0x10518520"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B17D00"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C2AF60"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="ResourceLoad" SymPrefix="ResLoad">
+			<SegmentAddress Section=".text" StartAddress="0x10518850"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B17D2C"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C784D8"/>
+			
+			<Segment Name="_AsyncFactory" SymPrefix="AsyncFactory">
+				<SegmentAddress Section=".text" StartAddress="0x10518850"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B17D2C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C784D8"/>
+			</Segment>
+			<Segment Name="_AsyncLoader" SymPrefix="AsyncLoader">
+				<SegmentAddress Section=".text" StartAddress="0x10519660"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B17E14"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C78508"/>
+			</Segment>
+			<Segment Name="_CallbackMan" SymPrefix="CallbackMan">
+				<SegmentAddress Section=".text" StartAddress="0x1051CB60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B18050"/>
+			</Segment>
+			<Segment Name="_MemoryDB" SymPrefix="MemoryDB">
+				<SegmentAddress Section=".text" StartAddress="0x1051CED0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B180A4"/>
+			</Segment>
+			<Segment Name="_ResourceMan" SymPrefix="ResourceMan">
+				<SegmentAddress Section=".text" StartAddress="0x10521060"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B18694"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C78510"/>
+			</Segment>
+			<Segment Name="_SegEpsilonAT" SymPrefix="EpsilonAT">
+				<SegmentAddress Section=".text" StartAddress="0x105249B0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B189D0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C786AC"/>
+			</Segment>
+		</SegmentGroup>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="ScriptIFace">
+		<SegmentAddress Section=".text" StartAddress="0x1052CAC0"/>
+		<SegmentAddress Section=".rdata" StartAddress="0x10B199A8"/>
+		<SegmentAddress Section=".data" StartAddress="0x10C2D108"/>
+		<SegmentAddress Section=".bss" StartAddress="0x10C786B4"/>
+		
+		<Segment Name="Animation" SymPrefix="Animation">
+			<SegmentAddress Section=".text" StartAddress="0x1052CAC0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B199A8"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C786B4"/>
+		</Segment>
+		<Segment Name="AssemblyManifestResourceFactory" SymPrefix="AMRF">
+			<SegmentAddress Section=".text" StartAddress="0x1052E030"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B19B40"/>
+		</Segment>
+		<Segment Name="Automation" SymPrefix="Automation">
+			<SegmentAddress Section=".text" StartAddress="0x1052E820"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B19CD4"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C786B8"/>
+		</Segment>
+		<Segment Name="CacheManager" SymPrefix="CacheManager">
+			<SegmentAddress Section=".text" StartAddress="0x1052EBE0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B19D04"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2D108"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C786C0"/>
+		</Segment>
+		<Segment Name="Camera" SymPrefix="Camera">
+			<SegmentAddress Section=".text" StartAddress="0x1052F430"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B19D80"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C786D8"/>
+		</Segment>
+		<Segment Name="CommandSystem" SymPrefix="CommandSystem">
+			<SegmentAddress Section=".text" StartAddress="0x10530990"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B19DF8"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C78778"/>
+		</Segment>
+		<Segment Name="DataFactory" SymPrefix="DataFactory">
+			<SegmentAddress Section=".text" StartAddress="0x10531C10"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B19E98"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2D130"/>
+		</Segment>
+		<Segment Name="DebugDraw" SymPrefix="DebugDraw">
+			<SegmentAddress Section=".text" StartAddress="0x10531D80"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1A0C4"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C78780"/>
+		</Segment>
+		<Segment Name="DeviceConfig" SymPrefix="DeviceConfig">
+			<SegmentAddress Section=".text" StartAddress="0x10532860"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1A120"/>
+		</Segment>
+		<Segment Name="EAText" SymPrefix="EAText">
+			<SegmentAddress Section=".text" StartAddress="0x10533310"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1A1A0"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C78790"/>
+		</Segment>
+		<Segment Name="Event" SymPrefix="Event">
+			<SegmentAddress Section=".text" StartAddress="0x105338A0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1A418"/>
+		</Segment>
+		<Segment Name="EventQueue" SymPrefix="EventQueue">
+			<SegmentAddress Section=".text" StartAddress="0x10533DB0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1A50C"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2F3E8"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C787F8"/>
+		</Segment>
+		<Segment Name="LoadSaveManager" SymPrefix="LoadSaveManager">
+			<SegmentAddress Section=".text" StartAddress="0x10533F80"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1A610"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2F400"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C78834"/>
+		</Segment>
+		<Segment Name="LocalizedStringService" SymPrefix="LocalizedStringService">
+			<SegmentAddress Section=".text" StartAddress="0x10534FF0"/>
+		</Segment>
+		<Segment Name="LookAtMgr" SymPrefix="LookAtMgr">
+			<SegmentAddress Section=".text" StartAddress="0x105350B0"/>
+		</Segment>
+		<Segment Name="NameGuidMapService" SymPrefix="NameGuidMapService">
+			<SegmentAddress Section=".text" StartAddress="0x10536280"/>
+		</Segment>
+		<Segment Name="Objects" SymPrefix="Objects">
+			<SegmentAddress Section=".text" StartAddress="0x105362D0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1AE18"/>
+		</Segment>
+		<Segment Name="OnlineFeatures" SymPrefix="OnlineFeatures">
+			<SegmentAddress Section=".text" StartAddress="0x10537240"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1AE34"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7886C"/>
+		</Segment>
+		<Segment Name="Query" SymPrefix="Query">
+			<SegmentAddress Section=".text" StartAddress="0x1053A7B0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1B510"/>
+		</Segment>
+		<Segment Name="Random" SymPrefix="Random">
+			<SegmentAddress Section=".text" StartAddress="0x1053B670"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1B5F8"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2F590"/>
+		</Segment>
+		<Segment Name="Route" SymPrefix="Route">
+			<SegmentAddress Section=".text" StartAddress="0x1053B6F0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1B658"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2F5A4"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C78944"/>
+		</Segment>
+		<Segment Name="SACS" SymPrefix="SACS">
+			<SegmentAddress Section=".text" StartAddress="0x10558940"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1E2B8"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2FC20"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C79434"/>
+		</Segment>
+		<Segment Name="ScriptProxy" SymPrefix="ScriptProxy">
+			<SegmentAddress Section=".text" StartAddress="0x1055B110"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1EA48"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2FD40"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7943C"/>
+		</Segment>
+		<Segment Name="Simulator" SymPrefix="Simulator">
+			<SegmentAddress Section=".text" StartAddress="0x1055CF60"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1F178"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2FD98"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7AFE0"/>
+		</Segment>
+		<Segment Name="Slots" SymPrefix="Slots">
+			<SegmentAddress Section=".text" StartAddress="0x1055FF10"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B1FDAC"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2FEE0"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7B080"/>
+		</Segment>
+		<Segment Name="SocialFeatures" SymPrefix="SocialFeatures">
+			<SegmentAddress Section=".text" StartAddress="0x10561AD0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B20108"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C2FF68"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7B09C"/>
+		</Segment>
+		<Segment Name="StopWatch" SymPrefix="StopWatch">
+			<SegmentAddress Section=".text" StartAddress="0x10566DE0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B20178"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C30008"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7B0A0"/>
+		</Segment>
+		<Segment Name="StreamHost" SymPrefix="StreamHost">
+			<SegmentAddress Section=".text" StartAddress="0x10567200"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B2040C"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C30068"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7B0A4"/>
+		</Segment>
+		<Segment Name="Swarm" SymPrefix="Swarm">
+			<SegmentAddress Section=".text" StartAddress="0x10568B20"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B209E0"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7B1C8"/>
+		</Segment>
+		<Segment Name="ThumbnailManager" SymPrefix="ThumbnailManager">
+			<SegmentAddress Section=".text" StartAddress="0x10569890"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B20A2C"/>
+		</Segment>
+		<Segment Name="UIManager" SymPrefix="UIManager">
+			<SegmentAddress Section=".text" StartAddress="0x1056B410"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B20B4C"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C30230"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7B1F8"/>
+		</Segment>
+		<Segment Name="VideoRecorder" SymPrefix="VideoRecorder">
+			<SegmentAddress Section=".text" StartAddress="0x10575C90"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B21924"/>
+		</Segment>
+		<Segment Name="WeatherControl" SymPrefix="WeatherControl">
+			<SegmentAddress Section=".text" StartAddress="0x10576260"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B2196C"/>
+		</Segment>
+		<Segment Name="World" SymPrefix="World">
+			<SegmentAddress Section=".text" StartAddress="0x105767D0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B21980"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C303BC"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7B2B0"/>
+		</Segment>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="Implementation">
+		<SegmentAddress Section=".text" StartAddress="0x1058B6E0"/>
+		<SegmentAddress Section=".rdata" StartAddress="0x10B26834"/>
+		<SegmentAddress Section=".data" StartAddress="0x10C30FFC"/>
+		<SegmentAddress Section=".bss" StartAddress="0x10C7BD88"/>
+		
+		<SegmentGroup Name="GraphicsUtils" SymPrefix="GfxUtil">
+			<SegmentAddress Section=".text" StartAddress="0x1058B6E0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B26834"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C30FFC"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7BD88"/>
+			
+			<Segment Name="_MaterialMaker" SymPrefix="MaterialMaker">
+				<SegmentAddress Section=".text" StartAddress="0x1058B6E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B26834"/>
+			</Segment>
+			<Segment Name="_Shader" SymPrefix="Shader">
+				<SegmentAddress Section=".text" StartAddress="0x1058D010"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B268D8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7BD88"/>
+			</Segment>
+			<Segment Name="_SpeedTree" SymPrefix="SpeedTree">
+				<SegmentAddress Section=".text" StartAddress="0x105946F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B26EF4"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C30FFC"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7BD98"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="FileUtil" SymPrefix="SIGSImpl">
+			<SegmentAddress Section=".text" StartAddress="0x105B7970"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B27DC0"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C314C8"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7D0E0"/>
+			
+			<Segment Name="_FileUtils" SymPrefix="FileUtils">
+				<SegmentAddress Section=".text" StartAddress="0x105B7970"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B27DC0"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C314C8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D0E0"/>
+			</Segment>
+			<Segment Name="_Product" SymPrefix="Product">
+				<SegmentAddress Section=".text" StartAddress="0x105C4000"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B28CA4"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C3169C"/>
+			</Segment>
+			<Segment Name="_rtp" SymPrefix="rtp">
+				<SegmentAddress Section=".text" StartAddress="0x105C4E60"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B28E78"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D190"/>
+			</Segment>
+			<Segment Name="_PersistReader" SymPrefix="PersistReader">
+				<SegmentAddress Section=".text" StartAddress="0x105C61C0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2AE88"/>
+			</Segment>
+			<Segment Name="_PersistWriter" SymPrefix="PersistWriter">
+				<SegmentAddress Section=".text" StartAddress="0x105C7170"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2AF84"/>
+			</Segment>
+			<Segment Name="_PropertyStream" SymPrefix="PropertyStream">
+				<SegmentAddress Section=".text" StartAddress="0x105C80D0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2AFB0"/>
+			</Segment>
+			<Segment Name="_ResUtil" SymPrefix="ResUtil">
+				<SegmentAddress Section=".text" StartAddress="0x105C9090"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2B048"/>
+			</Segment>
+			<Segment Name="_RenderUtil" SymPrefix="RenderUtil">
+				<SegmentAddress Section=".text" StartAddress="0x105CC980"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2B350"/>
+			</Segment>
+			<Segment Name="_ServiceUtil" SymPrefix="ServiceUtil">
+				<SegmentAddress Section=".text" StartAddress="0x105CCB70"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2B418"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D2E8"/>
+			</Segment>
+			<Segment Name="_XMLStreamAdapter" SymPrefix="XMLStreamAdapter">
+				<SegmentAddress Section=".text" StartAddress="0x105CD230"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2B4BC"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="UIImpl" SymPrefix="UIImpl">
+			<SegmentAddress Section=".text" StartAddress="0x105CECD0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B2B834"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C33940"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7D310"/>
+			
+			<Segment Name="_Billboard" SymPrefix="Billboard">
+				<SegmentAddress Section=".text" StartAddress="0x105CECD0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2B834"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C33940"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D310"/>
+			</Segment>
+			<Segment Name="_Collection" SymPrefix="Collection">
+				<SegmentAddress Section=".text" StartAddress="0x105D0870"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2BBFC"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C339AC"/>
+			</Segment>
+			<Segment Name="_ColorPick" SymPrefix="ColorPick">
+				<SegmentAddress Section=".text" StartAddress="0x105D52F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2C2A8"/>
+			</Segment>
+			<Segment Name="_CustomProxy" SymPrefix="CustomProxy">
+				<SegmentAddress Section=".text" StartAddress="0x105D5930"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2C330"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C339F8"/>
+			</Segment>
+			<Segment Name="_GlowEff" SymPrefix="GlowEff">
+				<SegmentAddress Section=".text" StartAddress="0x105D7020"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2C728"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C339FC"/>
+			</Segment>
+			<Segment Name="_GrowEff" SymPrefix="GrowEff">
+				<SegmentAddress Section=".text" StartAddress="0x105D7280"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2C8D8"/>
+			</Segment>
+			<Segment Name="_Headline" SymPrefix="Headline">
+				<SegmentAddress Section=".text" StartAddress="0x105D74E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2CA74"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C33A28"/>
+			</Segment>
+			<Segment Name="_Icon" SymPrefix="Icon">
+				<SegmentAddress Section=".text" StartAddress="0x105D7A70"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2CB70"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C33A30"/>
+			</Segment>
+			<Segment Name="_Layout" SymPrefix="Layout">
+				<SegmentAddress Section=".text" StartAddress="0x105D84F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2CF24"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C33AB4"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D458"/>
+			</Segment>
+			<Segment Name="_MapTag" SymPrefix="MapTag">
+				<SegmentAddress Section=".text" StartAddress="0x105DADD0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2D608"/>
+			</Segment>
+			<Segment Name="_SceneMgr" SymPrefix="SceneMgr">
+				<SegmentAddress Section=".text" StartAddress="0x105DBF90"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2D800"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C33AF0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D478"/>
+			</Segment>
+			<Segment Name="_ScrollArea" SymPrefix="ScrollArea">
+				<SegmentAddress Section=".text" StartAddress="0x105DD260"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2DCC8"/>
+			</Segment>
+			<Segment Name="_Serialize" SymPrefix="Serialize">
+				<SegmentAddress Section=".text" StartAddress="0x105DDB70"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2DDB8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D490"/>
+			</Segment>
+			<Segment Name="_SoundMgr" SymPrefix="SoundMgr">
+				<SegmentAddress Section=".text" StartAddress="0x105DE3D0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2DF58"/>
+			</Segment>
+			<Segment Name="_Trigger" SymPrefix="Trigger">
+				<SegmentAddress Section=".text" StartAddress="0x105DEC80"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2E048"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D4A4"/>
+			</Segment>
+			<Segment Name="_Window" SymPrefix="Window">
+				<SegmentAddress Section=".text" StartAddress="0x105E2460"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2EE90"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C33BC4"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D4A8"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="RouteImpl" SymPrefix="RouteImpl">
+			<SegmentAddress Section=".text" StartAddress="0x105E49E0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B2F280"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C33C38"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7D4D0"/>
+			<Segment Name="_SACS" SymPrefix="SACS">
+				<SegmentAddress Section=".text" StartAddress="0x105E49E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B2F280"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C33C38"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D4D0"/>
+			</Segment>
+			<Segment Name="_Footprint" SymPrefix="Footprint">
+				<SegmentAddress Section=".text" StartAddress="0x105F7F50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B30A50"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C33D68"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D7F0"/>
+			</Segment>
+			<Segment Name="_DataCT" SymPrefix="DataCT">
+				<SegmentAddress Section=".text" StartAddress="0x106012F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B312AC"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C33FA8"/>
+			</Segment>
+			<Segment Name="_Display" SymPrefix="Display">
+				<SegmentAddress Section=".text" StartAddress="0x10605C40"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B31500"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C34060"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D910"/>
+			</Segment>
+			<Segment Name="_RoutingJob" SymPrefix="RoutingJob">
+				<SegmentAddress Section=".text" StartAddress="0x1060AEE0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B3180C"/>
+			</Segment>
+			<Segment Name="_RoutingOptions" SymPrefix="RoutingOptions">
+				<SegmentAddress Section=".text" StartAddress="0x1060E3C0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B3197E"/>
+			</Segment>
+			<Segment Name="_RoutingPath" SymPrefix="RoutingPath">
+				<SegmentAddress Section=".text" StartAddress="0x1060F390"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B31AF8"/>
+			</Segment>
+			<Segment Name="_Placement" SymPrefix="Placement">
+				<SegmentAddress Section=".text" StartAddress="0x10613F10"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B31E14"/>
+			</Segment>
+			<Segment Name="_Slot" SymPrefix="Slot">
+				<SegmentAddress Section=".text" StartAddress="0x10618D30"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B31EF0"/>
+			</Segment>
+			<Segment Name="_System" SymPrefix="System">
+				<SegmentAddress Section=".text" StartAddress="0x1061A700"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B322A0"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C3423C"/>
+			</Segment>
+			<Segment Name="_Terrain" SymPrefix="Terrain">
+				<SegmentAddress Section=".text" StartAddress="0x10627370"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B33374"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C342F0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7D988"/>
+			</Segment>
+			<Segment Name="_Locomotion" SymPrefix="Locomotion">
+				<SegmentAddress Section=".text" StartAddress="0x1062B070"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B33474"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C343D4"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7DAB8"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="AudioImpl" SymPrefix="Audio">
+			<SegmentAddress Section=".text" StartAddress="0x10652240"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B38084"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C34900"/>
+			<Segment Name="Audio" SymPrefix="Audio">
+				<SegmentAddress Section=".text" StartAddress="0x10652240"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B38084"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C34900"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="SIGSImpl" SymPrefix="SIGSImpl">
+			<SegmentAddress Section=".text" StartAddress="0x10663770"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B3A990"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C36FD4"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7DE48"/>
+			<Segment Name="_SegEtaA" SymPrefix="EtaA">
+				<SegmentAddress Section=".text" StartAddress="0x10663770"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B3A990"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C36FD4"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7DE48"/>
+			</Segment>
+			<Segment Name="_Config" SymPrefix="Config">
+				<SegmentAddress Section=".text" StartAddress="0x106653F0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B3AD4C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7DF84"/>
+			</Segment>
+			<Segment Name="_Downloads" SymPrefix="Downloads">
+				<SegmentAddress Section=".text" StartAddress="0x10665FA0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B3AF4C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7DF88"/>
+			</Segment>
+			<Segment Name="_SegEtaB" SymPrefix="EtaB">
+				<SegmentAddress Section=".text" StartAddress="0x10670A50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B3C648"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C37440"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7E008"/>
+			</Segment>
+			<Segment Name="_UserLog" SymPrefix="UserLog">
+				<SegmentAddress Section=".text" StartAddress="0x1068B3E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B40D58"/>
+			</Segment>
+			<Segment Name="_Util" SymPrefix="Util">
+				<SegmentAddress Section=".text" StartAddress="0x1068C5D0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B41580"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7E378"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="AV" SymPrefix="AV">
+			<SegmentAddress Section=".text" StartAddress="0x1068E010"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B415B8"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C379E8"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7E59C"/>
+			<Segment Name="_Video" SymPrefix="Video">
+				<SegmentAddress Section=".text" StartAddress="0x1068E010"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B415B8"/>
+			</Segment>
+			<Segment Name="_Audio" SymPrefix="Audio">
+				<SegmentAddress Section=".text" StartAddress="0x106928E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4193C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C379E8"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7E59C"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="Swarm" SymPrefix="Swarm">
+			<SegmentAddress Section=".text" StartAddress="0x106B4780"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B4BAA8"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C38B44"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C7E980"/>
+			<Segment Name="_Beam" SymPrefix="Beam">
+				<SegmentAddress Section=".text" StartAddress="0x106B4780"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4BAA8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C38B44"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7E980"/>
+			</Segment>
+			<Segment Name="_Camera" SymPrefix="Camera">
+				<SegmentAddress Section=".text" StartAddress="0x106B9FC0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4C004"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C38BC4"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7EAC8"/>
+			</Segment>
+			<Segment Name="_Decal" SymPrefix="Decal">
+				<SegmentAddress Section=".text" StartAddress="0x106BB5D0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4C54C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C38C18"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7EB30"/>
+			</Segment>
+			<Segment Name="_Distribute" SymPrefix="Distribute">
+				<SegmentAddress Section=".text" StartAddress="0x106BE3E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4CBB8"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C38C80"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7EB70"/>
+			</Segment>
+			<Segment Name="_FastParticle" SymPrefix="FastParticle">
+				<SegmentAddress Section=".text" StartAddress="0x106C9C40"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4D3A0"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C38D44"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7EE20"/>
+			</Segment>
+			<Segment Name="_GameEff" SymPrefix="GameEff">
+				<SegmentAddress Section=".text" StartAddress="0x106CF500"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4D950"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C38DB0"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7EFB0"/>
+			</Segment>
+			<Segment Name="_MetaParticle" SymPrefix="MetaParticle">
+				<SegmentAddress Section=".text" StartAddress="0x106D11E0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4DAC4"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C38E08"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7EFE8"/>
+			</Segment>
+			<Segment Name="_ModelEff" SymPrefix="ModelEff">
+				<SegmentAddress Section=".text" StartAddress="0x106DE600"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4E7A4"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C38F00"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7F07C"/>
+			</Segment>
+			<Segment Name="_Particle" SymPrefix="Particle">
+				<SegmentAddress Section=".text" StartAddress="0x106E0F50"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4EA70"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C38F34"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7F0D4"/>
+			</Segment>
+			<Segment Name="_Ribbon" SymPrefix="Ribbon">
+				<SegmentAddress Section=".text" StartAddress="0x106F2AE0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B4F420"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C39390"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7F5D8"/>
+			</Segment>
+			<Segment Name="_ScreenEff" SymPrefix="ScreenEff">
+				<SegmentAddress Section=".text" StartAddress="0x106FC3D0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B50048"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C39480"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7F844"/>
+			</Segment>
+			<Segment Name="_Sequence" SymPrefix="Sequence">
+				<SegmentAddress Section=".text" StartAddress="0x107015D0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B50C34"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7F85C"/>
+			</Segment>
+			<Segment Name="_Shake" SymPrefix="Shake">
+				<SegmentAddress Section=".text" StartAddress="0x10702D30"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B50E58"/>
+			</Segment>
+			<Segment Name="_Sound" SymPrefix="Sound">
+				<SegmentAddress Section=".text" StartAddress="0x10703C10"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B510DC"/>
+			</Segment>
+			<Segment Name="_SegEtaC" SymPrefix="EtaC">
+				<SegmentAddress Section=".text" StartAddress="0x10705480"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B511BC"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C39580"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C7F8CC"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="Crossroads" SymPrefix="CRImpl">
+			<SegmentAddress Section=".text" StartAddress="0x107728B0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B52D4C"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C4C388"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C8DD38"/>
+			<Segment Name="DownloadContent" SymPrefix="DownloadContent">
+				<SegmentAddress Section=".text" StartAddress="0x107728B0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B52D4C"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C4C388"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C8DD38"/>
+			</Segment>
+			<Segment Name="_Crossroads" SymPrefix="Crossroads">
+				<SegmentAddress Section=".text" StartAddress="0x107D85C0"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B63050"/>
+				<SegmentAddress Section=".data" StartAddress="0x10C4FC6C"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C8EB40"/>
+			</Segment>
+		</SegmentGroup>
+		
+		<SegmentGroup Name="ScriptHost" SymPrefix="SHImpl">
+			<SegmentAddress Section=".text" StartAddress="0x10830250"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B6D420"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C8F75C"/>
+			<Segment Name="_ScriptHost" SymPrefix="ScriptHost">
+				<SegmentAddress Section=".text" StartAddress="0x10830250"/>
+				<SegmentAddress Section=".rdata" StartAddress="0x10B6D420"/>
+				<SegmentAddress Section=".bss" StartAddress="0x10C8F75C"/>
+			</Segment>
+		</SegmentGroup>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="Utility">
+		<SegmentAddress Section=".text" StartAddress="0x10848620"/>
+		<SegmentAddress Section=".rdata" StartAddress="0x10B70030"/>
+		<SegmentAddress Section=".data" StartAddress="0x10C50988"/>
+		<SegmentAddress Section=".bss" StartAddress="0x10C90680"/>
+		<Segment Name="_Gui" SymPrefix="Gui">
+			<SegmentAddress Section=".text" StartAddress="0x10848620"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B70030"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C50988"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C90680"/>
+		</Segment>
+		<Segment Name="_EAGimex" SymPrefix="EAGimex">
+			<SegmentAddress Section=".text" StartAddress="0x1087A900"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B74608"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C90698"/>
+		</Segment>
+		<Segment Name="_EALocale" SymPrefix="EALocale">
+			<SegmentAddress Section=".text" StartAddress="0x1087D2B0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B746F0"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C520C0"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C906A0"/>
+		</Segment>
+		<Segment Name="_EAMessage" SymPrefix="EAMessage">
+			<SegmentAddress Section=".text" StartAddress="0x10883600"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B771F0"/>
+		</Segment>
+		<Segment Name="_EAText" SymPrefix="EAText">
+			<SegmentAddress Section=".text" StartAddress="0x10884840"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B772AC"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C52714"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10C91770"/>
+		</Segment>
+		<Segment Name="_Font" SymPrefix="Font">
+			<SegmentAddress Section=".text" StartAddress="0x108A8120"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B82AFC"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CA7C80"/>
+		</Segment>
+		<Segment Name="_InputMan" SymPrefix="InputMan">
+			<SegmentAddress Section=".text" StartAddress="0x108D2420"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B860D4"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C550F0"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CA7C90"/>
+		</Segment>
+		<Segment Name="_ResSys" SymPrefix="ResSys">
+			<SegmentAddress Section=".text" StartAddress="0x108D6DC0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B87250"/>
+		</Segment>
+		<Segment Name="_UTFXML" SymPrefix="UTFXML">
+			<SegmentAddress Section=".text" StartAddress="0x108D8BA0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B880E8"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C55A90"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CA7CC0"/>
+		</Segment>
+		<Segment Name="_EACallStack" SymPrefix="EACallStack">
+			<SegmentAddress Section=".text" StartAddress="0x10901CC0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8ACC0"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C56EDC"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CA7D10"/>
+		</Segment>
+		<Segment Name="_EAProfiler" SymPrefix="EAProfiler">
+			<SegmentAddress Section=".text" StartAddress="0x10909CA0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8B708"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CA7D60"/>
+		</Segment>
+		<Segment Name="_EACom" SymPrefix="EACom">
+			<SegmentAddress Section=".text" StartAddress="0x1090DDC0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8D234"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CA7D74"/>
+		</Segment>
+		<Segment Name="_EAIO" SymPrefix="EAIO">
+			<SegmentAddress Section=".text" StartAddress="0x1090EFB0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8D29C"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CA7D78"/>
+		</Segment>
+		<Segment Name="_Threads" SymPrefix="Threads">
+			<SegmentAddress Section=".text" StartAddress="0x10914350"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8D530"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C570E8"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CA821C"/>
+		</Segment>
+		<Segment Name="_MemoryMan" SymPrefix="MemoryMan">
+			<SegmentAddress Section=".text" StartAddress="0x10918D70"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8DAD0"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C57208"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CABC48"/>
+		</Segment>
+		<Segment Name="_EACallback" SymPrefix="EACallback">
+			<SegmentAddress Section=".text" StartAddress="0x1091D680"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8DD84"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CABC84"/>
+		</Segment>
+		<Segment Name="_EAClipboard" SymPrefix="EAClipboard">
+			<SegmentAddress Section=".text" StartAddress="0x1091E340"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8DE00"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CABC9C"/>
+		</Segment>
+		<Segment Name="_EACommandLine" SymPrefix="EACommandLine">
+			<SegmentAddress Section=".text" StartAddress="0x1091EE40"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8DEB8"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CABCB4"/>
+		</Segment>
+		<Segment Name="_Refpack" SymPrefix="Refpack">
+			<SegmentAddress Section=".text" StartAddress="0x1091FFB0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8DF54"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C57248"/>
+		</Segment>
+		<Segment Name="_EAIniFile" SymPrefix="EAIniFile">
+			<SegmentAddress Section=".text" StartAddress="0x10922980"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8E0B0"/>
+		</Segment>
+		<Segment Name="_EAProcess" SymPrefix="EAProcess">
+			<SegmentAddress Section=".text" StartAddress="0x109255D0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8E210"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CABCBC"/>
+		</Segment>
+		<Segment Name="_EASharedLibrary" SymPrefix="EASharedLibrary">
+			<SegmentAddress Section=".text" StartAddress="0x10925780"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8E278"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C572E8"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CABCC8"/>
+		</Segment>
+		<Segment Name="_EAString" SymPrefix="EAString">
+			<SegmentAddress Section=".text" StartAddress="0x10926DB0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8E3F8"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C572FC"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CABD10"/>
+		</Segment>
+		<Segment Name="_EAStdC" SymPrefix="EAStdC">
+			<SegmentAddress Section=".text" StartAddress="0x10930BD0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8E79C"/>
+		</Segment>
+		<Segment Name="_EATextUtil" SymPrefix="EATextUtil">
+			<SegmentAddress Section=".text" StartAddress="0x10932C50"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B8E7B4"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C58D64"/>
+		</Segment>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="Wrap">
+		<SegmentAddress Section=".text" StartAddress="0x1097CFD0"/>
+		<SegmentAddress Section=".rdata" StartAddress="0x10B95EA0"/>
+		<SegmentAddress Section=".data" StartAddress="0x10C59B30"/>
+		<SegmentAddress Section=".bss" StartAddress="0x10CAD510"/>
+		<Segment Name="AnimationManager" SymPrefix="AnimationManager">
+			<SegmentAddress Section=".text" StartAddress="0x1097CFD0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B95EA0"/>
+		</Segment>
+		<Segment Name="App3D" SymPrefix="App3D">
+			<SegmentAddress Section=".text" StartAddress="0x1097D350"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B95EC0"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C59B30"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CAD510"/>
+		</Segment>
+		<Segment Name="AudioWrap" SymPrefix="AudioWrap">
+			<SegmentAddress Section=".text" StartAddress="0x1097E7C0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B961F8"/>
+		</Segment>
+		<Segment Name="CASPartDataResourceWrap" SymPrefix="CASPartDataResourceWrap">
+			<SegmentAddress Section=".text" StartAddress="0x1097EE00"/>
+		</Segment>
+		<Segment Name="CASUtilsWrap" SymPrefix="CASUtilsWrap">
+			<SegmentAddress Section=".text" StartAddress="0x1097F1E0"/>
+		</Segment>
+		<Segment Name="SysPaths" SymPrefix="SysPaths">
+			<SegmentAddress Section=".text" StartAddress="0x1097F560"/>
+		</Segment>
+		<Segment Name="HashUtils" SymPrefix="HashUtils">
+			<SegmentAddress Section=".text" StartAddress="0x1097F710"/>
+		</Segment>
+		<Segment Name="GameObjectFactory" SymPrefix="GameObjectFactory">
+			<SegmentAddress Section=".text" StartAddress="0x1097F740"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96324"/>
+		</Segment>
+		<Segment Name="ConfigRegistry" SymPrefix="ConfigRegistry">
+			<SegmentAddress Section=".text" StartAddress="0x10982530"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96484"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CB7F30"/>
+		</Segment>
+		<Segment Name="ContentManager" SymPrefix="ContentManager">
+			<SegmentAddress Section=".text" StartAddress="0x10982820"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B964A4"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C59BB0"/>
+		</Segment>
+		<Segment Name="GfxDevice" SymPrefix="GfxDevice">
+			<SegmentAddress Section=".text" StartAddress="0x10985990"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CB7F48"/>
+		</Segment>
+		<Segment Name="GraphicsUtilWrap" SymPrefix="GraphicsUtilWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10985C00"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96930"/>
+		</Segment>
+		<Segment Name="LocalizedStringServiceWrap" SymPrefix="LocalizedStringServiceWrap">
+			<SegmentAddress Section=".text" StartAddress="0x109863E0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B969D8"/>
+		</Segment>
+		<Segment Name="LotWrap" SymPrefix="LotWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10986490"/>
+		</Segment>
+		<Segment Name="Manifest" SymPrefix="Manifest">
+			<SegmentAddress Section=".text" StartAddress="0x10986990"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96A34"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CB8078"/>
+		</Segment>
+		<Segment Name="ModelProxyWrap" SymPrefix="ModelProxyWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10986AB0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96A54"/>
+		</Segment>
+		<Segment Name="PackageTool" SymPrefix="PackageTool">
+			<SegmentAddress Section=".text" StartAddress="0x10987050"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96A88"/>
+		</Segment>
+		<Segment Name="PatternExportWrap" SymPrefix="PatternExportWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10988E30"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96CB0"/>
+		</Segment>
+		<Segment Name="PondWrap" SymPrefix="PondWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10989A40"/>
+		</Segment>
+		<Segment Name="ResourceMgr" SymPrefix="ResourceMgr">
+			<SegmentAddress Section=".text" StartAddress="0x10989D60"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96E14"/>
+		</Segment>
+		<Segment Name="RigResource" SymPrefix="RigResource">
+			<SegmentAddress Section=".text" StartAddress="0x1098B940"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96F9C"/>
+		</Segment>
+		<Segment Name="RoadWrap" SymPrefix="RoadWrap">
+			<SegmentAddress Section=".text" StartAddress="0x1098C0C0"/>
+		</Segment>
+		<Segment Name="SacsWrap" SymPrefix="SacsWrap">
+			<SegmentAddress Section=".text" StartAddress="0x1098C8B0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B96FCC"/>
+		</Segment>
+		<Segment Name="SceneWrap" SymPrefix="SceneWrap">
+			<SegmentAddress Section=".text" StartAddress="0x1098E5C0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B971D0"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CB8090"/>
+		</Segment>
+		<Segment Name="SeaWrap" SymPrefix="SeaWrap">
+			<SegmentAddress Section=".text" StartAddress="0x1098F8B0"/>
+		</Segment>
+		<Segment Name="ShaderSet" SymPrefix="ShaderSet">
+			<SegmentAddress Section=".text" StartAddress="0x1098F980"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B9725C"/>
+		</Segment>
+		<Segment Name="ShaderLibrary" SymPrefix="ShaderLibrary">
+			<SegmentAddress Section=".text" StartAddress="0x1098FBF0"/>
+		</Segment>
+		<Segment Name="SharedInitWrap" SymPrefix="SharedInitWrap">
+			<SegmentAddress Section=".text" StartAddress="0x1098FD10"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B97280"/>
+		</Segment>
+		<Segment Name="SimBuilderWrap" SymPrefix="SimBuilderWrap">
+			<SegmentAddress Section=".text" StartAddress="0x1098FDA0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B972A8"/>
+		</Segment>
+		<Segment Name="Sims3Bundle" SymPrefix="Sims3Bundle">
+			<SegmentAddress Section=".text" StartAddress="0x10990F80"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B97300"/>
+		</Segment>
+		<Segment Name="Sims3PackFile" SymPrefix="Sims3PackFile">
+			<SegmentAddress Section=".text" StartAddress="0x10992580"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B973D4"/>
+		</Segment>
+		<Segment Name="SimServiceWrap" SymPrefix="SimServiceWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10992D30"/>
+		</Segment>
+		<Segment Name="SimulationObjectResourceWrap" SymPrefix="SimulationObjectResourceWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10992D60"/>
+		</Segment>
+		<Segment Name="StatsManager" SymPrefix="StatsManager">
+			<SegmentAddress Section=".text" StartAddress="0x10993330"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B97638"/>
+		</Segment>
+		<Segment Name="StopWatchLow" SymPrefix="StopWatchLow">
+			<SegmentAddress Section=".text" StartAddress="0x109933C0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B9765C"/>
+		</Segment>
+		<Segment Name="TextRenderer" SymPrefix="TextRenderer">
+			<SegmentAddress Section=".text" StartAddress="0x109934F0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B97690"/>
+		</Segment>
+		<Segment Name="TextureBuilderWrap" SymPrefix="TextureBuilderWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10993780"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B976C0"/>
+		</Segment>
+		<Segment Name="ThumbnailManagerLow" SymPrefix="ThumbnailManagerLow">
+			<SegmentAddress Section=".text" StartAddress="0x10994670"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B977F8"/>
+		</Segment>
+		<Segment Name="TrackMask" SymPrefix="TrackMask">
+			<SegmentAddress Section=".text" StartAddress="0x10995AE0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B979A0"/>
+		</Segment>
+		<Segment Name="VisualProxyResourceWrap" SymPrefix="VisualProxyResourceWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10995C20"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B979BC"/>
+		</Segment>
+		<Segment Name="ObjectManagerWrap" SymPrefix="ObjectManagerWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10995ED0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B979DC"/>
+		</Segment>
+		<Segment Name="WorldWrap" SymPrefix="WorldWrap">
+			<SegmentAddress Section=".text" StartAddress="0x10996610"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B97A10"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C59F10"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CB81AC"/>
+		</Segment>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="Low">
+		<SegmentAddress Section=".text" StartAddress="0x1099A6C0"/>
+		<SegmentAddress Section=".rdata" StartAddress="0x10B97CA8"/>
+		<SegmentAddress Section=".data" StartAddress="0x10C59F9C"/>
+		<SegmentAddress Section=".bss" StartAddress="0x10CB81E0"/>
+		
+		<Segment Name="_SegLambda" SymPrefix="SegLambda">
+			<SegmentAddress Section=".text" StartAddress="0x1099A6C0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B97CA8"/>
+		</Segment>
+		
+		<Segment Name="D3DX" SymPrefix="D3DX">
+			<SegmentAddress Section=".text" StartAddress="0x1099AACC"/>
+		</Segment>
+		
+		<Segment Name="_SegIota" SymPrefix="SegIota">
+			<SegmentAddress Section=".text" StartAddress="0x1099AB00"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10B97CF0"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C59F9C"/>
+			<SegmentAddress Section=".bss" StartAddress="0x10CB81E0"/>
+		</Segment>
+		
+		<Segment Name="C_Lib" SymPrefix="C_Lib">
+			<SegmentAddress Section=".text" StartAddress="0x10A908BE"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10BE9AE8"/>
+		</Segment>
+		
+		<Segment Name="NetworkLow" SymPrefix="NetworkLow">
+			<SegmentAddress Section=".text" StartAddress="0x10A917A4"/>
+		</Segment>
+		
+		<Segment Name="_SegXi" SymPrefix="SegXi">
+			<SegmentAddress Section=".text" StartAddress="0x10A91A80"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10BE9B00"/>
+			<SegmentAddress Section=".data" StartAddress="0x10C6E3D0"/>
+		</Segment>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="ExceptionHandling" IsBuildChainArtifact="True">
+		<SegmentAddress Section=".text" StartAddress="0x10A92ED0"/>
+		<SegmentAddress Section=".rdata" StartAddress="0x10BEA48C"/>
+		
+		<Segment Name="Unwind" SymPrefix="Unwind">
+			<SegmentAddress Section=".text" StartAddress="0x10A92ED0"/>
+			<SegmentAddress Section=".rdata" StartAddress="0x10BEA48C"/>
+		</Segment>
+		
+		<Segment Name="_SegKappa" SymPrefix="SegKappa">
+			<SegmentAddress Section=".text" StartAddress="0x10A964B0"/>
+		</Segment>
+	</SegmentGroup>
+	
+	<SegmentGroup Name="DLLImageImport" IsBuildChainArtifact="True">
+		<SegmentAddress Section=".rdata" StartAddress="0x10BEDC94"/>
+		<Segment Name="MSDLL_ImageImport" SymPrefix="MSDLL_ImageImport">
+			<SegmentAddress Section=".rdata" StartAddress="0x10BEDC94"/>
+		</Segment>
+	</SegmentGroup>
+	
+</ProgramUnit>

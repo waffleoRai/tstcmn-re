@@ -1,0 +1,6 @@
+*.dll
+asm/
+build/
+expected/
+objconv/
+script/pyutil/__pycache__
